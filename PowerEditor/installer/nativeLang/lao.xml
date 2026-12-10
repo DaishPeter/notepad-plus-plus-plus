@@ -5,7 +5,7 @@ Translation note:
 2. All the comments are for explanation, they are not for translation.
 -->
 <NotepadPlus>
-	<Native-Langue name="ລາວ" filename="lao.xml" version="8.9.6.4">
+	<Native-Langue name="ລາວ" filename="lao.xml" version="v8.9.6.4">
 		<Menu>
 			<Main>
 				<!-- Main Menu Entries -->

@@ -39,7 +39,7 @@ set pluginBinaries=..\bin\plugins\NppExport\NppExport.dll ..\bin64\plugins\NppEx
 REM macro is used to sign NppShell.dll & NppShell.msix with hash algorithm SHA256, due to signtool.exe bug:
 REM "error 0x8007000B: The signature hash method specified (SHA512) must match the hash method used in the app package block map (SHA256)."
 REM "The hashAlgorithm specified in the /fd parameter is incorrect. Rerun SignTool using hashAlgorithm that matches the app package block map (used to create the app package)"
-REM Note that Publisher in Packaging/AppxManifest.xml‎ should match with the Subject of certificate.
+REM Note that Publisher in Packaging/AppxManifest.xml should match with the Subject of certificate.
 REM https://learn.microsoft.com/en-us/windows/msix/package/signing-known-issues
 set nppShellBinaries=..\bin\NppShell.x86.dll  ..\bin64\NppShell.msix  ..\bin64\NppShell.x64.dll ..\binarm64\NppShell.msix ..\binarm64\NppShell.arm64.dll
 

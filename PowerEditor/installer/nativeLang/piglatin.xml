@@ -5,7 +5,7 @@
 
 
 <NotepadPlus>
-	<Native-Langue name="Pig Latin" filename="piglatin.xml" version="8.9.8.1">
+	<Native-Langue name="Pig Latin" filename="piglatin.xml" version="v8.9.8.1">
 		<Menu>
 			<Main>
 				<!-- Main Menu Entries -->

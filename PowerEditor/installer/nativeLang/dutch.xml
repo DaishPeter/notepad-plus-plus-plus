@@ -12,7 +12,7 @@ Modifications from 2021-01-28 and onwards by Thomas De Rocker (RockyTDR, notepad
 Last modified on 2026-10-12 by BdR76.
 -->
 <NotepadPlus>
-	<Native-Langue name="Nederlands" filename="dutch.xml" version="8.9.6.4">
+	<Native-Langue name="Nederlands" filename="dutch.xml" version="v8.9.6.4">
 		<Menu>
 			<Main>
 				<!-- Main Menu Entries -->

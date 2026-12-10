@@ -68,3 +68,7 @@ Automated version of the URL detection test
 
 An automated version of the test can be conducted by running verifyUrlDetection.ps1.
 This is mainly to run the test in Appveyor.
+The LuaScript plugin binaries (LuaScript.dll, Lua.dll) are no longer stored in the
+repository; if they are not present under plugins\LuaScript, the script downloads
+them from the official release (https://github.com/dail8859/LuaScript/releases)
+and removes them again after the run.

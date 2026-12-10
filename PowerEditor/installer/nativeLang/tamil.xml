@@ -5,7 +5,7 @@ Translation note:
 2. All the comments are for explanation, they are not for translation.
 -->
 <NotepadPlus>
-	<Native-Langue name="தமிழ்" filename="tamil.xml" version="8.9.6.2">
+	<Native-Langue name="தமிழ்" filename="tamil.xml" version="v8.9.6.2">
 		<Menu>
 			<Main>
 				<!-- Main Menu Entries -->

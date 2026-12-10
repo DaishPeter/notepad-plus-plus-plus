@@ -38,7 +38,7 @@ Additionnal information about Corsican localization:
 	https://github.com/Patriccollu/Lingua_Corsa-Infurmatica/blob/ceppu/Prughjetti/Notepad%2B%2B/Traduzzione.md
 -->
 <NotepadPlus>
-	<Native-Langue name="Corsu" filename="corsican.xml" version="8.9.8.1">
+	<Native-Langue name="Corsu" filename="corsican.xml" version="v8.9.8.1">
 		<Menu>
 			<Main>
 				<!-- Main Menu Entries -->
